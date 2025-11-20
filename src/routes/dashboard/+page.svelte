@@ -77,7 +77,7 @@
 	}
 </script>
 
-<div class="container mx-auto p-8 space-y-8">
+<div class="container mx-auto px-8 pb-8 pt-28 space-y-8">
 	<div class="flex items-center justify-between">
 		<div>
 			<h1 class="text-3xl font-bold">Dashboard</h1>

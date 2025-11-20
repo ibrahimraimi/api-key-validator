@@ -2,6 +2,8 @@
 
 A web app to securely validate API keys for multiple providers.
 
+![API Key Validator](./static/banner.png)
+
 ## Features
 
 - **Multi-Provider Validation**: Supports OpenAI, Stripe, and GitHub.

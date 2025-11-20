@@ -37,7 +37,7 @@
 </script>
 
 <div class="min-h-screen flex items-center justify-center p-4 bg-zinc-50 dark:bg-zinc-950">
-	<Card.Root class="w-full max-w-sm">
+	<Card.Root class="w-full max-w-md">
 		<Card.Header>
 			<Card.Title class="text-2xl">Register</Card.Title>
 			<Card.Description>Create a new account</Card.Description>

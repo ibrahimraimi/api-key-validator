@@ -28,7 +28,7 @@
 	];
 </script>
 
-<div class="container mx-auto p-8 space-y-8">
+<div class="container mx-auto px-8 pb-8 pt-28 space-y-8">
 	<div class="space-y-2">
 		<h1 class="text-3xl font-bold">API Providers</h1>
 		<p class="text-muted-foreground">Discover supported API providers and their validation details.</p>

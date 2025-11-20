@@ -26,7 +26,7 @@
 </script>
 
 <div class="min-h-screen flex items-center justify-center p-4 bg-zinc-50 dark:bg-zinc-950">
-	<Card.Root class="w-full max-w-sm">
+	<Card.Root class="w-full max-w-md">
 		<Card.Header>
 			<Card.Title class="text-2xl">Login</Card.Title>
 			<Card.Description>Enter your credentials to access your account</Card.Description>
